@@ -26,12 +26,13 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          # Before the domain moves, the site lives at https://nemenman.github.io/nemenmanlab.org/.
-          # After DNS points nemenmanlab.org here, set the repository variable SITE_BASE to "/".
-          SITE_BASE: ${{ vars.SITE_BASE || '/nemenmanlab.org' }}
-          SITE_URL: ${{ vars.SITE_URL || 'https://nemenman.github.io' }}
-          # Yellow "Draft" reviewer notes; set the repository variable to "false" at launch.
-          SHOW_DRAFT_NOTES: ${{ vars.SHOW_DRAFT_NOTES || 'true' }}
+          # The site is served at https://nemenmanlab.org/ (custom domain set in the repository's
+          # Pages settings). To build a preview under a sub-path instead, set the repository
+          # variables SITE_BASE (e.g. "/nemenmanlab.org") and SITE_URL.
+          SITE_BASE: ${{ vars.SITE_BASE || '/' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://nemenmanlab.org' }}
+          # Yellow "Draft" reviewer notes; off for the live site.
+          SHOW_DRAFT_NOTES: ${{ vars.SHOW_DRAFT_NOTES || 'false' }}
           ASTRO_TELEMETRY_DISABLED: 1
       - uses: actions/upload-pages-artifact@v3
         with:
