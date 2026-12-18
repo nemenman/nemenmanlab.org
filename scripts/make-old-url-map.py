@@ -24,6 +24,10 @@ MAIN = {
     "News": "/news/",
     "Open positions": "/join/", "FAQ": "/join/", "Postdoctoral position in theoretical biophysics": "/join/",
     "About our work": "/press/",
+    # Reports the CV lists as available on the site (CV items u1-u3).
+    "Kominis and Nemenman, 1997": "/papers/kominis-nemenman-1997-l3-note-2157.pdf",
+    "Holy and Nemenman, 2002": "/papers/holy-nemenman-2002-kitp.pdf",
+    "Margolin et al., 2004b": "/papers/margolin-2004-aracne-yeast.pdf",
 }
 RESEARCH = re.compile(r"^(Information processing in biological systems|Stochastic dynamics on biological networks|Visual neural computation|"
                       r"Learning, adaptation, and adaptive behaviors|Entropy Estimation|Entropy estimation methods|Reverse engineering cellular networks|"
